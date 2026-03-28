@@ -1,0 +1,30 @@
+name: flow
+description: A minimal, premium-quality mobile focus timer app.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.4.9
+  shared_preferences: ^2.2.2
+  google_fonts: ^6.1.0
+  flutter_animate: ^4.5.0
+  audioplayers: ^5.2.1
+  intl: ^0.19.0
+  vibration: ^1.8.4
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  # assets:
+  #   - assets/audio/rain.mp3
+  #   - assets/audio/white_noise.mp3
+  #   - assets/audio/cafe.mp3
